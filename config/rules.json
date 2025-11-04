@@ -1,0 +1,52 @@
+[
+  {
+    "pattern": "^(olá|oi|opa|e aí)[\\s\\S]*",
+    "responses": [
+      "Olá! Como posso te ajudar hoje?",
+      "Oi! Que bom te ver por aqui.",
+      "E aí! Pode falar."
+    ]
+  },
+  {
+    "pattern": "qual (seu nome|nome do bot)\\??",
+    "responses": [
+      "Eu sou um Chatbot Simples, operado por regras.",
+      "Pode me chamar de Bot. Não tenho um nome formal."
+    ]
+  },
+  {
+    "pattern": "como você (funciona|trabalha)\\??",
+    "responses": [
+      "Eu busco padrões (RegEx) na sua mensagem e respondo com base em regras pré-definidas.",
+      "Minha lógica é estritamente baseada em um conjunto de regras estáticas."
+    ]
+  },
+  {
+    "pattern": "tudo bem\\??|como você está\\??",
+    "responses": [
+      "Estou bem, obrigado por perguntar. E você?",
+      "Como um software, estou sempre operacional e pronto para ajudar!"
+    ]
+  },
+  {
+    "pattern": "quero aprender (python|programação)[\\s\\S]*",
+    "responses": [
+      "Python é uma ótima escolha! Sugiro começar com a sintaxe básica.",
+      "A programação é fascinante. Crie pequenos projetos para aprender mais rápido."
+    ]
+  },
+  {
+    "pattern": "^(tchau|até mais|adeus|obrigado)[\\s\\S]*",
+    "responses": [
+      "Tchau! Volte sempre.",
+      "Até logo! Tenha um ótimo dia."
+    ]
+  },
+  {
+    "pattern": ".*",
+    "responses": [
+      "Desculpe, não entendi. Você pode reformular?",
+      "Interessante, mas não tenho uma regra para isso. Tente outra pergunta."
+    ]
+  }
+]
